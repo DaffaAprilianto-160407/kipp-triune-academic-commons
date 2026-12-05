@@ -104,11 +104,13 @@ Di lembar kedua, tulis arti skor 1, 3, dan 5 untuk setiap kriteria. Contoh untuk
 
 | Kriteria | Skor 1 | Skor 3 | Skor 5 |
 |---|---|---|---|
-| Dampak pada akar penyebab | Tidak menyasar akar penyebab mana pun, hanya kendala | Menyasar sebagian satu akar penyebab | Langsung menyasar akar penyebab utama |
+| Dampak pada akar penyebab | Tidak menyasar akar penyebab maupun kendala | Menyasar sebagian satu akar penyebab | Langsung menyasar akar penyebab utama |
 | Bisa dijalankan sendiri | Hampir seluruhnya butuh orang lain untuk mulai | Bisa dimulai sendiri, tetapi butuh bantuan di tengah jalan | Bisa dijalankan sendiri dari awal sampai akhir |
 | Ringan | Butuh banyak waktu atau tenaga tambahan setiap minggu | Butuh waktu rutin yang wajar | Hampir tidak menambah beban |
 | Aman (risiko efek samping kecil) | Efek samping besar, misalnya merusak relasi atau kualitas tugas | Ada efek samping yang bisa dikelola | Efek samping hampir tidak ada |
 | Tidak bergantung pihak lain (mandiri) | Hasilnya ditentukan keputusan pihak lain | Sebagian hasil bergantung pada pihak lain | Hasilnya tidak bergantung pada pihak lain |
+
+Skor 2 dan 4 dipakai untuk posisi di antara patokan; misalnya, alternatif yang hanya menyasar kendala (seperti D) diberi skor 2.
 
 Hasil yang diharapkan: setiap kriteria punya patokan tertulis, sehingga dua orang yang memberi skor bisa menjelaskan alasan angkanya.
 
