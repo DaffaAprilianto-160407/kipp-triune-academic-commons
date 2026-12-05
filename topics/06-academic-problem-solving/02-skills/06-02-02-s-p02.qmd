@@ -55,7 +55,7 @@ Serah-terima dari tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd) / [
 
 - Kendala: tanggal tenggat dari pengampu.
 - Pareto: tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 13, R02 15, R03 12).
-- Need statement (S-P01): "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok". [TODO — Tim 11] cocokkan dengan kalimat lengkap di S-P01.
+- Need statement (S-P01): "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok". [TODO – Tim 11] cocokkan dengan kalimat lengkap di S-P01.
 
 Ringkasan pengguna dari wawancara C-P01 (kode anonim):
 
@@ -251,7 +251,7 @@ Keputusan C-P01: putaran 1 menjalankan A saja; putaran 2 menjalankan A dengan fa
 | B | Anggota kelompok tidak menepati tenggat internal | Sedang | Tinggi | Sepakati tenggat internal (bagian anggota H-7, penggabungan H-3) di awal tugas, dan cek kemajuan sebelum H-7 |
 | B | Kontrak kelompok terasa kaku bagi anggota | Sedang | Sedang | Susun kontrak bersama, buat singkat, dan sepakati cara mengubahnya jika ada halangan |
 
-[TODO — Tim 11] cocokkan dengan empat risiko di C-P01.
+[TODO – Tim 11] cocokkan dengan empat risiko di C-P01.
 
 ### Hasil per putaran (evaluasi nilai)
 
@@ -321,7 +321,7 @@ A dipilih untuk putaran 1 karena totalnya tertinggi (4,30) dan tetap peringkat 1
 
 | No | Temuan reviewer | Tanggapan | Revisi |
 |---|---|---|---|
-| 1 | [TODO — reviewer tim lain] | | |
+| 1 | [TODO – reviewer tim lain] | | |
 
 **Refleksi:** diisi setelah review lintas tim.
 
