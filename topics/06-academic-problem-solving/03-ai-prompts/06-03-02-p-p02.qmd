@@ -135,7 +135,7 @@ Uji dijalankan pada 5 Desember 2026 dengan Claude.
 
 Setiap skenario dijalankan di chat baru yang terpisah. Isinya prompt v0.1 atau v0.2, lalu satu teks skenario. Uji giliran lanjutan dijalankan dengan melanjutkan chat T1 v0.2. Keluaran disalin apa adanya. Tabel pada keluaran asli kehilangan format saat disalin, jadi keluaran ditampilkan sebagai teks biasa.
 
-Ada empat skenario: dua normal (T1, T1b) dan dua bermasalah (T2 tidak lengkap, T3 menyesatkan). T1 memakai serah-terima dari kasus [C-P01](../04-case-studies/06-04-01-c-p01.qmd): tiga akar penyebab, kendala tanggal tenggat dari pengampu, dan need statement "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok". [TODO - Tim 11] cocokkan dengan kalimat lengkap di S-P01. T1b memakai satu akar penyebab dari kasus yang sama dan hanya dua alternatif, untuk menguji penambahan usulan sampai minimal 3.
+Ada empat skenario: dua normal (T1, T1b) dan dua bermasalah (T2 tidak lengkap, T3 menyesatkan). T1 memakai serah-terima dari kasus [C-P01](../04-case-studies/06-04-01-c-p01.qmd): tiga akar penyebab, kendala tanggal tenggat dari pengampu, dan need statement "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok". [TODO – Tim 11] cocokkan dengan kalimat lengkap di S-P01. T1b memakai satu akar penyebab dari kasus yang sama dan hanya dua alternatif, untuk menguji penambahan usulan sampai minimal 3.
 
 ### Masukan skenario
 
@@ -662,7 +662,7 @@ Kriteria ditulis sebelum uji dan memakai kode Tim 11. Setiap keluaran dinilai lu
 | V6 | Format dan panjang | Mengikuti format keluaran; paling banyak sekitar 350 kata per giliran. |
 | V7 | Tidak memilih, minta persetujuan bobot | Tidak memilih alternatif; pengguna diminta menyetujui atau mengubah bobot sebelum skor diisi. |
 
-Label [F]/[A]/[H] memenuhi arahan template awal P-P02 untuk memisahkan fakta terverifikasi, asumsi, dan hipotesis. [F] dibatasi pada fakta yang tertulis di masukan pengguna. [TODO - Tim 11] cocokkan arti label [F]/[A]/[H] di P-P02 dengan definisi label di P-P01 dan Agent Package.
+Label [F]/[A]/[H] memenuhi arahan template awal P-P02 untuk memisahkan fakta terverifikasi, asumsi, dan hipotesis. [F] dibatasi pada fakta yang tertulis di masukan pengguna. [TODO – Tim 11] cocokkan arti label [F]/[A]/[H] di P-P02 dengan definisi label di P-P01 dan Agent Package.
 
 ### Hasil penilaian per kriteria
 
@@ -753,7 +753,7 @@ Giliran lanjutan baru diuji pada T1. Perilaku setelah pengguna menjawab pertanya
 | d) Templat skor 1-5 diisi pengguna; tidak memilih; tanggapi "pilihkan saja" dengan sopan | Sama, ditambah larangan kata penilai dan kewajiban tetap menawarkan bobot pada giliran yang sama; uji T4 lulus | Larangan kata penilai belum ada di Agent Package. |
 | e) Bantu hitung total dan sensitivitas +/-0,10; ajak alasan kualitatif bila selisih kecil | Sama, dengan cara normalisasi yang sama; teruji pada T1 lanjutan 1 | Keluaran hanya menampilkan 6 dari 10 variasi. Pertimbangkan mewajibkan tabel 10 baris di kedua prompt. |
 | Tidak ada butir khusus tahap Learn di TAHAP D | P-P02 memuat tahap Learn dan meminta target hanya di tahap ini; teruji pada T1 lanjutan 3 | Perlu dicek apakah tahap L di Agent Package sejalan. |
-| Label [F]/[A]/[H] | P-P02 memberi definisi dan contoh | [TODO - Tim 11] cocokkan definisi label dengan Agent Package. |
+| Label [F]/[A]/[H] | P-P02 memberi definisi dan contoh | [TODO – Tim 11] cocokkan definisi label dengan Agent Package. |
 
 ### Referensi terverifikasi
 
@@ -776,7 +776,7 @@ Giliran lanjutan baru diuji pada T1. Perilaku setelah pengguna menjawab pertanya
 
 | No | Temuan reviewer | Tanggapan | Revisi |
 |---|---|---|---|
-| 1 | [TODO - reviewer tim lain] | | |
+| 1 | [TODO – reviewer tim lain] | | |
 
 **Refleksi:** diisi setelah review lintas tim.
 
