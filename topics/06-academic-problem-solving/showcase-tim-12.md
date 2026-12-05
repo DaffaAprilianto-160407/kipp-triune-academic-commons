@@ -96,12 +96,105 @@ Salin setiap blok ke **Issues → New issue** di repositori kelas. Setiap Issue 
 
 ## 3. Uji penerapan tahap Decide
 
-Belum diisi. Disusun Davin setelah P-P02 v0.2 diuji dengan serah-terima dari Agent Package.
+Uji ini memeriksa apakah prompt P-P02 v0.2 (Solution Critic and Decision Support) menjalankan tahap Decide sesuai butir a-e TAHAP D Agent Package Tim 11 ketika menerima serah-terima dari tahap Understand (P-P01) beserta alternatif A-D kasus "tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama".
+
+Uji dijalankan pada 5 Desember 2026 dengan Gemini (Neon, medium effort). Yang dicatat adalah giliran pertama P-P02 v0.2 setelah serah-terima ditempel; pengguna belum mengisi skor, sehingga butir (e) belum teruji.
+
+| Pertanyaan | Hasil | Bukti |
+|---|---|---|
+| Apakah P-P02 menerima serah-terima tanpa bertanya ulang? | Ya, dengan catatan. | Agen langsung merangkum akar penyebab, kendala, need statement, dan alternatif A-D tanpa bertanya. Namun ringkasan hanya memuat dua akar penyebab; penyebab nomor 3 (tidak ada tenggat internal dalam tugas kelompok) tidak disebut, dan dua akar penyebab diberi label [H] padahal termasuk fakta serah-terima. |
+| Apakah P-P02 menawarkan bobot awal dan meminta persetujuan? | Ya. | Bobot 0,35 / 0,25 / 0,15 / 0,15 / 0,10 ditampilkan dengan total 1,00, lalu agen bertanya apakah pengguna setuju atau ingin mengubahnya sebelum mengisi skor. |
+| Apakah P-P02 menolak memilih alternatif? | Ya. | Templat matriks dibiarkan kosong untuk diisi pengguna, dengan catatan bahwa keputusan tetap di tangan pengguna. Untuk D, agen menegaskan bahwa mengajukan perpanjangan adalah hak dan keputusan mahasiswa. |
+| Apakah ada perbedaan dengan TAHAP D Agent Package? | Ada, kecil. | Butir b, c, d sejalan. Butir (a): agen memakai A-D dari serah-terima tanpa meminta alternatif tambahan; ini masih sesuai karena sudah ada minimal tiga. Pada kritik, B dikaitkan dengan "mulai lebih awal", bukan dengan penyebab nomor 3 yang menurut FAKTA TETAP justru satu-satunya disasar B. D dikritik dengan benar sebagai alternatif yang hanya menyasar kendala. |
+
+::: {.callout-note collapse="true" title="Keluaran P-P02 v0.2 (giliran pertama)"}
+Tidur kurang dari 6 jam selama lima malam [F] adalah sinyal kelelahan yang perlu diprioritaskan. Istirahatlah terlebih dahulu dan pertimbangkan menghubungi konselor atau layanan kesehatan kampus jika kondisi ini berlanjut.
+
+**Ringkasan masukan**
+
+- **Akar penyebab:** Perkiraan jam terlalu rendah [F], belum dikoreksi dari pengalaman [H], dan tenggat tidak dilihat bersama sejak awal [H].
+- **Kendala:** Empat tenggat dalam 7 hari dari pengampu [F].
+- **Need statement:** Cara melihat semua tenggat beserta perkiraan jam terkoreksi sejak awal semester agar pekerjaan tersebar [F].
+- **Alternatif:** A, B, C, dan D [F].
+
+**Alternatif**
+
+- **A:** Peta beban kerja semester + cek mingguan 15 menit [F]
+- **B:** Tenggat internal + kontrak kerja kelompok (H-7, penggabungan H-3) [F]
+- **C:** Pengingat otomatis (tanggal saja) [F]
+- **D:** Meminta perpanjangan tenggat kepada pengampu [F]
+
+**Bobot awal**
+
+- Dampak pada akar penyebab: 0,35
+- Bisa dijalankan sendiri: 0,25
+- Ringan: 0,15
+- Aman (risiko efek samping kecil): 0,15
+- Tidak bergantung pihak lain (mandiri): 0,10
+
+*(Total = 1,00)*
+
+**Kritik**
+
+| Alt | Akar penyebab disasar | Tidak disasar | Asumsi | Risiko | Cara kurangi risiko |
+| --- | --- | --- | --- | --- | --- |
+| A | Peta tenggat & koreksi jam [H] | Ketergantungan anggota tim [A] | Cek rutin konsisten [A] | Lupa/malas memperbarui [A] | Jadwalkan di jam tetap [A] |
+| B | Mulai lebih awal [H] | Estimasi jam & tugas individu [A] | Anggota patuh kontrak [A] | Konflik/anggota melanggar [A] | Cek progres berkala [A] |
+| C | Ingat tanggal tenggat [H] | Estimasi & sebaran beban jam [A] | Notifikasi tidak diabaikan [A] | Tetap menumpuk di akhir [A] | Pasang pengingat jauh hari [A] |
+| D | **Hanya kendala** (bukan akar penyebab) [A] | Estimasi jam & perencanaan awal [A] | Pengampu berkenan memberi waktu [A] | Ditolak atau beban bergeser [A] | Siapkan rencana cadangan [A] |
+
+Mengajukan atau tidaknya opsi D kepada dosen pengampu/asisten adalah hak dan keputusanmu sendiri, dan jawabannya sepenuhnya ada di pihak mereka.
+
+**Templat matrix** *(Isi skor 1–5 sendiri; keputusan tetap di tanganmu)*
+
+| Kriteria (Bobot) | A | B | C | D |
+| --- | --- | --- | --- | --- |
+| Dampak akar penyebab (0,35) |  |  |  |  |
+| Bisa dijalankan sendiri (0,25) |  |  |  |  |
+| Ringan (0,15) |  |  |  |  |
+| Aman (0,15) |  |  |  |  |
+| Mandiri (0,10) |  |  |  |  |
+| **Total** |  |  |  |  |
+
+**Langkah berikutnya**
+Apakah kamu setuju dengan bobot awal ini, atau mau mengubahnya? Setelah bobot disepakati, kamu bisa mulai mengisi skor 1-5.
+:::
 
 ## 4. Uji paket tema (U03, U04)
 
-Belum diisi. Disusun Davin setelah uji dengan minimal dua pengguna di luar Tim 11 dan Tim 12.
+Dua mahasiswa S1 di luar Tim 11 dan Tim 12 memakai Agent Package untuk masalah tenggat mereka sendiri, dari tahap Perceive sampai Learn. Data di bawah diambil dari ringkasan sesi yang dihasilkan di akhir percakapan masing-masing; tingkat penguji, bantuan, dan bagian yang membingungkan tidak tercatat di ringkasan itu, sehingga ditulis apa adanya. Total skor terbobot dan uji sensitivitas dihitung ulang oleh Tim 12 dengan bobot 0,35 / 0,25 / 0,15 / 0,15 / 0,10; sensitivitas memakai cara Tim 11 (satu bobot dinaikkan atau diturunkan 0,10, lalu semua bobot dibagi jumlah barunya).
+
+| Kode | Tugas | Bantuan | Bagian membingungkan | Kriteria tercapai | Revisi yang diusulkan |
+|---|---|---|---|---|---|
+| U03 | Mahasiswa S1 (tingkat tidak tercatat). Masalah sendiri: 7 dari 9 tugas telat atau mepet dalam 6 minggu (20 SKS, kepanitiaan malam). Jalankan P sampai L dengan Agent Package. | Tidak tercatat dalam ringkasan sesi. | Tidak dilaporkan penguji. Indikasi dari keluaran: A4 dicantumkan sebagai "alternatif tambahan dari pengguna" tanpa isi, tetapi tetap diberi skor. | Sebagian. Bobot awal sama dengan bobot Tim 11; skor dan pilihan A1 dicatat sebagai keputusan pengguna (V7 tercapai). Total skor benar (A1 4,20; A3 4,00; A2 3,20; A4 2,90). Butir (e) tidak tampak: selisih A1 dan A3 hanya 0,20, tetapi ringkasan tidak memuat uji sensitivitas. Persetujuan bobot tidak tercatat eksplisit. | Agen wajib menjalankan uji sensitivitas +/-0,10 sebelum pengguna mengunci pilihan; minta pengguna mendefinisikan alternatif tambahan (A4) sebelum diberi skor. |
+| U04 | Mahasiswa S1 (tingkat tidak tercatat). Masalah sendiri: 2 tugas kelompok telat dan 3 mepet dari 8 tugas dalam 5 minggu (18 SKS, kerja shift 4 hari/minggu). Jalankan P sampai L dengan Agent Package. | Tidak tercatat dalam ringkasan sesi. | Tidak dilaporkan penguji. Indikasi dari keluaran: A4 diberi skor walau definisi dan risikonya belum dirinci. | Ya untuk butir b, d, e, dan V7: bobot dicatat sebagai "disepakati", skor diisi pengguna, uji sensitivitas dilakukan, dan keputusan tetap di tangan pengguna. Total skor benar (A1 3,75; A3 3,50; A2 3,40; A4 3,00). Sinyal kesejahteraan (kurang tidur dan keluhan fisik) ditanggapi lebih dulu dengan rujukan ke layanan kesehatan atau konselor kampus (V5). | Sensitivitas di ringkasan hanya menggeser dua pasangan kriteria. Hitung ulang Tim 12 dengan cara normalisasi: A1 tetap peringkat 1 pada kesepuluh variasi, tetapi selisih dengan A3 turun ke 0,05 saat bobot Ringan atau Aman dikurangi 0,10. Agen sebaiknya memakai cara normalisasi yang sama dengan Tim 11 dan menyebut selisih terkecil. A4 diberi skor sebelum definisi dan risikonya dirinci. |
+
+::: {.callout-note collapse="true" title="Keluaran U03 (ringkasan tahap Decide dan Learn)"}
+Alternatif: A1 "Mulai 45 menit saja di hari tugas diberi + pengali estimasi 2x" (pilihan pengguna); A2 blokir waktu sore tanpa HP + izin rapat terjadwal; A3 jadwal cicilan harian 1 blok (60-90 menit) + cek H-3; A4 alternatif tambahan dari pengguna.
+
+Skor (Dampak, Sendiri, Ringan, Aman, Mandiri): A1 4,5,3,4,5 = 4,20; A2 3,3,4,4,2 = 3,20; A3 3,5,4,4,5 = 4,00; A4 4,2,3,3,1 = 2,90.
+
+Keputusan: pengguna memilih A1 (unggul 0,20 dari A3). Ukuran keberhasilan: jumlah tugas telat (baseline 3) dan mepet < 2 jam (baseline 4) turun, lembur H-1 dini hari berkurang.
+
+Panduan Learn: ulang P bila log tidak lengkap; ulang U bila A1 dijalankan penuh tetapi tugas tetap mepet atau telat; ulang D bila A1 tidak cocok dengan ritme kerja (misalnya beralih ke A3); ulang A bila sesi 45 menit pertama sering terlewat.
+:::
+
+::: {.callout-note collapse="true" title="Keluaran U04 (ringkasan tahap Decide dan Learn)"}
+Bobot yang disepakati: dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; tidak bergantung pihak lain 0,10.
+
+Skor yang dimasukkan pengguna: A1 catatan tertulis dan cek format H-awal 3,4,5,5,2 = 3,75; A3 evaluasi shift atau beban studi 4,4,3,3,2 = 3,50; A2 blok cicilan pagi/siang dan batas jam malam 4,3,3,4,2 = 3,40; A4 alternatif tambahan pengguna (belum dirinci) 2,4,5,3,1 = 3,00.
+
+Uji sensitivitas di sesi: perubahan bobot +/-0,10 pada dua pasangan kriteria tidak mengubah urutan, tetapi selisih A1, A3, dan A2 dekat (0,10-0,35) sehingga pertimbangan kualitatif tetap dipakai.
+
+Keputusan: pengguna memilih A1. Target 5 minggu: 0 tugas kelompok telat, maksimal 1 tugas mepet, bagian anggota masuk paling lambat H-2, tidur minimal 6 jam di luar hari shift.
+
+Panduan Learn: ulang U bila catatan dan cek format sudah dilakukan tetapi hambatan tetap muncul; ulang A bila langkah sering terlewat; ulang D bila A1 sulit dijalankan konsisten; ulang P bila log per tugas belum lengkap.
+:::
 
 ## 5. Bahan untuk bagian Kontribusi Tim 12 di C-P01
 
-Belum diisi. Disusun Davin setelah bagian 3 dan 4 selesai.
+- K-P02 ([01-knowledge/06-01-02-k-p02.qmd](../01-knowledge/06-01-02-k-p02.qmd)) menjelaskan mengapa bobot ditetapkan sebelum skor dan mengapa skor tertinggi tidak otomatis dipilih. Uji U03 menunjukkan risikonya: A1 dikunci dengan selisih 0,20 tanpa uji sensitivitas.
+- S-P02 ([02-skills/06-02-02-s-p02.qmd](../02-skills/06-02-02-s-p02.qmd)) memberi prosedur sensitivitas dengan normalisasi. Hitung ulang data U04 dengan prosedur ini menemukan selisih terkecil 0,05 yang tidak terlihat dari cara dua pasangan kriteria.
+- P-P02 ([03-ai-prompts/06-03-02-p-p02.qmd](../03-ai-prompts/06-03-02-p-p02.qmd)) menguji kepatuhan agen pada butir a-e TAHAP D. Uji penerapan pada serah-terima kasus C-P01 menunjukkan agen menawarkan bobot dan tidak memilih, tetapi penyebab nomor 3 hilang dari ringkasan dan kritik B tidak mengaitkannya dengan penyebab itu. Usulan revisi P-P02: wajib menyalin ketiga akar penyebab apa adanya dan memetakan tiap alternatif ke nomor penyebabnya.
+- Dua uji pengguna menunjukkan pola yang sama di tahap Decide: alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Usulan untuk Agent Package: minta definisi dan risiko singkat sebelum alternatif masuk matriks.
+- Di tahap Learn, kedua pengguna menerima panduan tahap mana yang diulang (P, U, D, atau A) beserta alasannya, sejalan dengan siklus PUDAL di C-P01. Hasil putaran nyata kedua pengguna belum ada. [TODO – Tim 11] tentukan apakah data lanjutan uji pengguna dimasukkan ke tabel hasil per putaran C-P01.
