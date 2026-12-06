@@ -300,6 +300,8 @@ Indikator jawaban benar:
 
 **Langkah yang diuji:** Membaca materi K-P02, memahami contoh penerapan, kemudian menjawab tiga soal latihan.
 
+**Bantuan yang diberikan:** Tidak ada; penguji hanya menerima tautan K-P02 dan soal latihan.
+
 **Hasil dan bukti:**
 
 - Soal 1: Berhasil membedakan alternatif dan kriteria serta menjelaskan alasan penetapan bobot sebelum pemberian skor.
