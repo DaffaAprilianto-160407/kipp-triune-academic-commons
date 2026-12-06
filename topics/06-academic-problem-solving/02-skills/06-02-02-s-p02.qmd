@@ -55,9 +55,9 @@ Serah-terima dari tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd) / [
 
 - Kendala: tanggal tenggat dari pengampu.
 - Pareto: tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 13, R02 15, R03 12).
-- Need statement (S-P01): "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok". [TODO – Tim 11] cocokkan dengan kalimat lengkap di S-P01.
+- Need statement (S-P01): "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok, agar pekerjaan tersebar ke beberapa minggu".
 
-Ringkasan pengguna dari wawancara C-P01 (kode anonim):
+Ringkasan pengguna dari C-P01 (kode anonim):
 
 - R01 (tingkat 2): baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya; perkiraan jamnya jauh terlalu rendah.
 - R02 (tingkat 1, aktif di kepanitiaan): menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat.
@@ -253,7 +253,7 @@ Keputusan C-P01: putaran 1 menjalankan A saja; putaran 2 menjalankan A dengan fa
 | B | Anggota kelompok tidak menepati tenggat internal | Sedang | Tinggi | Sepakati tenggat internal (bagian anggota H-7, penggabungan H-3) di awal tugas, dan cek kemajuan sebelum H-7 |
 | B | Kontrak kelompok terasa kaku bagi anggota | Sedang | Sedang | Susun kontrak bersama, buat singkat, dan sepakati cara mengubahnya jika ada halangan |
 
-[TODO – Tim 11] cocokkan dengan empat risiko di C-P01.
+Dicocokkan dengan tabel risiko C-P01. Risiko "perkiraan jam tetap optimis" sama (kemungkinan Tinggi, dampak Tinggi). "Cek mingguan tidak dijalankan" sejalan dengan "peta beban kerja ditinggalkan setelah 2–3 minggu" di C-P01, tetapi C-P01 menilai dampaknya Tinggi. "Anggota tidak menepati tenggat internal" melengkapi risiko "anggota tidak menyepakati tenggat internal" di C-P01. C-P01 juga mencatat risiko "pemilihan alternatif diserahkan ke AI", yang tidak dimasukkan di sini karena bukan risiko dari alternatif A atau B.
 
 ### Hasil per putaran (evaluasi nilai)
 
@@ -306,25 +306,26 @@ A dipilih untuk putaran 1 karena totalnya tertinggi (4,30) dan tetap peringkat 1
 - International Organization for Standardization. (2018). *ISO 31000:2018 Risk management - Guidelines*. https://www.iso.org/standard/65694.html
   Mendukung prinsip mengidentifikasi, menganalisis, dan menangani risiko yang dipakai untuk tabel risiko pada langkah 9.
 
-**Izin penggunaan data.** Semua angka contoh berasal dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) Tim 11 dan tidak memakai data pribadi. Responden dan penguji hanya disebut dengan kode anonim (R01-R03, U01-U02).
+**Izin penggunaan data.** Semua angka contoh berasal dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) Tim 11 dan tidak memakai data pribadi. Responden dan penguji hanya disebut dengan kode anonim (R01–R03).
 
 ## Catatan penggunaan AI dan etika
 
 - **Peran AI:** menyusun draf prosedur, tabel contoh, tabel simulasi, dan tabel troubleshooting S-P02.
 - **Pengecekan manusia:** Owen Reyhan Martua Pasaribu membuka setiap tautan referensi, menghitung ulang setiap angka, dan mencocokkannya dengan C-P01.
-- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Ringkasan wawancara R01-R03 dan uji pengguna U01-U02 dikutip dari C-P01 (Tim 11).
-- **Batasan:** skor 1-5 dan bobot pada contoh adalah penilaian Tim 11 untuk satu kasus, sehingga hasil decision matrix ini tidak bisa dipakai langsung untuk masalah mahasiswa lain; tutorial ini juga belum diuji coba oleh pengguna di luar tim.
+- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Ringkasan R01–R03 dikutip dari C-P01 (Tim 11).
+- **Batasan:** skor 1-5 dan bobot pada contoh adalah penilaian Tim 11 untuk satu kasus, sehingga hasil decision matrix ini tidak bisa dipakai langsung untuk masalah mahasiswa lain; selain pengecekan ulang perhitungan oleh reviewer Tim 01, tutorial ini belum diuji oleh pengguna sasaran di luar tim.
 
 ## Peer review, uji pengguna, dan refleksi
 
-**Reviewer dari tim lain:** RV-S02, reviewer dari tim lain.
+**Reviewer dari tim lain:** AgastyaTristan (Tim 01), review di PR #28, 6 Desember 2026.
 
-**Bukti uji:** diisi setelah uji dilakukan.
+**Bukti uji:** Reviewer Tim 01 (AgastyaTristan) menjalankan ulang langkah 3–8 di spreadsheet memakai rumus di tutorial (`SUM`, `SUMPRODUCT`, `RANK`, dan normalisasi bobot). Hasilnya cocok dengan file: total 4,30 / 3,80 / 3,75 / 2,20; A tetap peringkat 1 pada kesepuluh variasi sensitivitas (peringkat 2 diisi C enam kali dan B empat kali); what-if skor Dampak A 5 / 4 / 3 sama; titik impas bobot Dampak 0,22. Pengecekan ini dicatat sebagai bukti uji awal oleh pembaca dari tim lain. Uji pengguna U06 (mahasiswa di luar Tim 11 dan Tim 12 yang memakai langkah S-P02 untuk masalahnya sendiri) belum dilakukan.
 
 | No | Temuan reviewer | Tanggapan | Revisi |
 |---|---|---|---|
-| 1 | [TODO – reviewer tim lain] | | |
+| 1 | Masih ada dua penanda yang menunggu Tim 11, di need statement dan di tabel risiko; perlu dicocokkan dengan C-P01 sebelum status naik ke reviewed. | Diperbaiki. | Need statement dilengkapi sesuai S-P01, dan catatan di bawah tabel risiko dicocokkan dengan tabel risiko C-P01. |
+| 2 | Catatan AI menyebut tutorial belum diuji pengguna di luar tim; percobaan reviewer boleh dicatat sebagai bukti uji awal. | Diperbaiki. | Pengecekan ulang reviewer dicatat di Bukti uji sebagai uji awal. Uji pengguna U06 menyusul dan akan ditambahkan di bagian yang sama. |
 
 **Refleksi:** diisi setelah review lintas tim.
 
-**Tautan PR/Issue:** diisi setelah PR dibuka.
+**Tautan PR/Issue:** [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28)
