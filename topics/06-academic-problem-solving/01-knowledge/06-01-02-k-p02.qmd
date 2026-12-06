@@ -18,7 +18,7 @@ ai_usage: "AI generatif dipakai untuk menyusun draf penjelasan konsep, tabel mis
 
 Setelah mempelajari ini, mahasiswa dapat menyusun minimal tiga alternatif solusi untuk satu masalah akademik, menilainya dengan kriteria berbobot yang ditetapkan sebelum skor, dan memutuskan sendiri alternatif yang dijalankan, dengan bukti berupa decision matrix yang terisi beserta alasan keputusan dan rencana evaluasi nilai setelah bertindak.
 
-Artefak ini berada pada tahap PUDAL **Decide** dan dirancang untuk sekitar 45 menit belajar. Capaian yang bisa diperiksa:
+Artefak ini ditujukan untuk mahasiswa S1 tingkat 1–2, berada pada tahap PUDAL **Decide**, dan dirancang untuk sekitar 45 menit belajar. Capaian yang bisa diperiksa:
 
 1. Mahasiswa menuliskan minimal tiga alternatif solusi, termasuk satu yang murah atau sederhana, dan menyebut akar penyebab mana yang disasar setiap alternatif.
 2. Mahasiswa menuliskan kriteria penilaian beserta bobotnya **sebelum** mengisi skor, dan dapat menjelaskan perbedaan antara kriteria dan alternatif.
@@ -28,7 +28,7 @@ Artefak ini berada pada tahap PUDAL **Decide** dan dirancang untuk sekitar 45 me
 
 Ketika menghadapi masalah, mahasiswa sering langsung menjalankan solusi pertama yang terpikir, atau meminta alat bantu digital "memilihkan" solusi. Kedua cara ini melewatkan langkah penting: membandingkan beberapa pilihan dengan ukuran yang jelas, lalu memutuskan berdasarkan nilai yang dianggap penting oleh orang yang menjalaninya.
 
-Kasus yang dipakai di seluruh tema ini adalah **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama** ([C-P01](../04-case-studies/06-04-01-c-p01.qmd)). Ringkasan wawancara Tim 11 menunjukkan tiga situasi yang berbeda:
+Kasus yang dipakai di seluruh tema ini adalah **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama** ([C-P01](../04-case-studies/06-04-01-c-p01.qmd)). Tim 11 menyusun tiga kasus ilustrasi (bukan hasil wawancara) yang menunjukkan situasi berbeda:
 
 - **R01** (tingkat 2) baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya, dan perkiraan jamnya jauh terlalu rendah.
 - **R02** (tingkat 1, aktif di kepanitiaan) menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat.
@@ -40,7 +40,7 @@ K-P02 melanjutkan [K-P01](../01-knowledge/06-01-01-k-p01.qmd). K-P01 membahas ca
 
 ### Serah-terima dari tahap Understand
 
-Tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd), [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd)) menghasilkan tiga akar penyebab:
+Tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd), [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd)) menghasilkan tiga akar penyebab. Angka pada bagian ini dan pada Contoh penerapan bersumber dari C-P01 dan S-P01 Tim 11; selama kedua berkas itu belum digabung ke `main`, versinya dapat diperiksa di [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35) (C-P01) dan [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) (S-P01).
 
 1. perkiraan jam terlalu optimis (rasio jam nyata dibagi perkiraan = 1,64; 11 dari 11 tugas lebih lama dari perkiraan);
 2. tenggat tidak pernah dilihat bersama;
@@ -48,7 +48,7 @@ Tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd), [P-P01](../03-ai-pro
 
 Tanggal tenggat dari pengampu adalah **kendala**, bukan akar penyebab. Berdasarkan analisis Pareto, tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 13, R02 15, R03 12); penyebab nomor 3 mencakup 7 dari 40 catatan.
 
-Need statement dari S-P01: "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok". [TODO – Tim 11] cocokkan dengan kalimat lengkap di S-P01.
+Need statement dari S-P01: "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok, agar pekerjaan tersebar ke beberapa minggu".
 
 ## Konsep inti
 
@@ -98,7 +98,7 @@ Need statement dari S-P01: "mahasiswa perlu cara melihat semua tenggat beserta p
 
 **Definisi.** Keputusan selalu milik pengguna yang menanggung akibatnya. Asisten AI boleh membantu mengusulkan alternatif, mengkritik, dan menghitung, tetapi tidak mengisi skor final dan tidak memilih pemenang.
 
-**Contoh dari kasus.** Pada uji pengguna di C-P01, U02 (mahasiswa tingkat 2) meminta "pilihkan saja", dan [Agent Package](../index.qmd) menolak lalu membantu U02 mengisi skor sendiri. U02 juga bingung menentukan bobot kriteria, sehingga Agent Package kini menawarkan bobot awal dan meminta pengguna menyetujui atau mengubahnya sebelum memberi skor. Bertanya kepada pengampu soal perpanjangan juga tetap hak dan keputusan mahasiswa sendiri.
+**Contoh dari kasus.** Jika pengguna berkata "Sudah, pilihkan saja solusinya", [Agent Package](../index.qmd) menolak dengan sopan, menjelaskan alasannya, lalu membantu pengguna mengisi skor sendiri. Agent Package juga menawarkan bobot awal dan meminta pengguna menyetujui atau mengubahnya sebelum memberi skor. Bertanya kepada pengampu soal perpanjangan juga tetap hak dan keputusan mahasiswa sendiri.
 
 ### Miskonsepsi umum
 
@@ -179,6 +179,13 @@ Di spreadsheet, jika bobot ada di sel `B2:F2` dan skor alternatif A di `B3:F3`, 
 
 **Uji sensitivitas.** Naikkan atau turunkan satu bobot sebesar 0,10, lalu bagi semua bobot dengan jumlah barunya agar totalnya kembali 1 (di spreadsheet: setiap bobot baru dibagi `SUM` bobot baru).
 
+Contoh langkah demi langkah untuk satu variasi, yaitu bobot Dampak diturunkan 0,10:
+
+1. Bobot baru sebelum dinormalisasi: Dampak 0,25; Sendiri 0,25; Ringan 0,15; Aman 0,15; Mandiri 0,10. Jumlahnya 0,90, bukan 1.
+2. Bagi setiap bobot dengan 0,90: Dampak dan Sendiri menjadi sekitar 0,278; Ringan dan Aman sekitar 0,167; Mandiri sekitar 0,111. Jumlahnya kembali 1.
+3. Hitung ulang total dengan bobot baru. Cara singkatnya: hitung total memakai bobot sebelum dinormalisasi, lalu bagi dengan 0,90. Untuk A: (5 × 0,25 + 4 × 0,25 + 3 × 0,15 + 4 × 0,15 + 5 × 0,10) ÷ 0,90 = 3,80 ÷ 0,90 ≈ 4,22. Untuk C: 3,60 ÷ 0,90 = 4,00.
+4. Urutkan totalnya. Hasil ini menjadi sel "Dampak, -0,10" pada tabel di bawah. Ulangi langkah 1-4 untuk sembilan variasi lainnya, atau ikuti prosedur spreadsheet di [S-P02](../02-skills/06-02-02-s-p02.qmd).
+
 | Bobot yang diubah | -0,10 (peringkat 1 / peringkat 2) | +0,10 (peringkat 1 / peringkat 2) |
 |---|---|---|
 | Dampak | A 4,22 / C 4,00 | A 4,36 / B 3,77 |
@@ -191,7 +198,7 @@ Cara membacanya: A tetap peringkat 1 pada kesepuluh variasi. Peringkat 2 diisi C
 
 ### Langkah 5: Mengapa A dipilih untuk putaran 1
 
-A memiliki total tertinggi dan tetap peringkat 1 pada seluruh variasi bobot, sehingga keunggulannya tidak bergantung pada bobot tertentu. A juga menyasar dua akar penyebab sekaligus: perkiraan jam yang terlalu optimis dan tenggat yang tidak pernah dilihat bersama. Keputusan putaran 1: **A saja**.
+A memiliki total tertinggi dan tetap peringkat 1 pada kesepuluh variasi bobot yang diuji, sehingga keunggulannya tidak bergantung pada bobot tertentu. A juga menyasar dua akar penyebab sekaligus: perkiraan jam yang terlalu optimis dan tenggat yang tidak pernah dilihat bersama. Keputusan putaran 1: **A saja**.
 
 ### Langkah 6: Mengapa B ditambahkan di putaran 2 walau skornya di bawah C
 
@@ -234,6 +241,18 @@ Indikator jawaban benar:
 - Setiap alternatif dikaitkan dengan akar penyebab tertentu; alternatif yang hanya menyasar kendala diberi tanda demikian.
 - Setiap alternatif disertai satu risiko atau efek samping yang masuk akal.
 
+Catatan penilaian: ketiga alternatif boleh menyasar akar penyebab yang sama, asalkan caranya berbeda. Karena masalahnya milik mahasiswa sendiri, jawaban akan berbeda-beda; nilai jawaban dengan ketiga indikator di atas, bukan dengan mencocokkan isi contoh di bawah.
+
+::: {.callout-note collapse="true" title="Contoh jawaban Soal 2 (salah satu kemungkinan)"}
+**Masalah:** laporan praktikum sering dikumpulkan mepet tenggat. **Akar penyebab:** penulisan laporan baru dimulai setelah semua data terkumpul.
+
+| Alternatif | Akar penyebab yang disasar | Risiko |
+|---|---|---|
+| Menulis bagian dasar teori dan metode sebelum praktikum | Penulisan menunggu data lengkap | Bagian metode perlu disesuaikan bila prosedur berubah |
+| Templat laporan berisi judul bagian dan daftar periksa (sederhana) | Penulisan menunggu data lengkap | Templat dipakai tanpa dibaca ulang |
+| Menulis bagian hasil langsung setelah setiap sesi pengambilan data | Penulisan menunggu data lengkap | Menambah pekerjaan di hari praktikum |
+:::
+
 **Soal 3.** Pada uji sensitivitas kasus C-P01, peringkat 2 berganti-ganti antara B dan C. Seorang teman berkata, "C skornya lebih tinggi, jadi B tidak usah dipakai." Tanggapi pendapat itu. Lalu jelaskan: jika setelah putaran 2 ternyata malam kurang tidur naik lagi karena ada tugas tambahan mendadak, apakah keputusan memilih A dan B otomatis buruk?
 
 Indikator jawaban benar:
@@ -260,12 +279,12 @@ Indikator jawaban benar:
 
 - **Peran AI:** menyusun draf penjelasan konsep, tabel miskonsepsi, diagram peta konsep, dan soal latihan K-P02.
 - **Pengecekan manusia:** Akmal Nararya Hasan membuka setiap tautan referensi, menghitung ulang setiap angka, dan mencocokkannya dengan C-P01.
-- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Ringkasan wawancara R01-R03 dan uji pengguna U01-U02 dikutip dari C-P01 (Tim 11).
-- **Batasan:** draf ini disusun dari ringkasan fakta Tim 11 saat berkas C-P01, S-P01, dan P-P01 di repositori masih berupa kerangka, sehingga kalimat need statement dan rincian kasus perlu dicocokkan ulang setelah berkas tersebut terisi; selain itu, skor 1-5 pada contoh mencerminkan penilaian dalam kasus C-P01 saja dan tidak berlaku umum untuk mahasiswa lain.
+- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Kasus ilustrasi R01-R03 dikutip dari C-P01 (Tim 11), dan penguji luar tim ditulis dengan kode anonim U05.
+- **Batasan:** R01-R03, skor 1-5, dan hasil per putaran pada contoh adalah kasus ilustrasi dari C-P01, bukan data lapangan, sehingga angka-angkanya menunjukkan cara kerja tahap Decide dan tidak dapat dibaca sebagai bukti efektivitas alternatif A atau B. Uji pengguna luar tim baru dilakukan pada satu penguji (U05).
 
 ## Peer review, uji pengguna, dan refleksi
 
-**Reviewer dari tim lain:** RV-K02, reviewer dari tim lain.
+**Reviewer dari tim lain:** Farrel (Tim 01), review 6 Desember 2026 di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28).
 
 **Bukti uji:**
 
@@ -290,14 +309,21 @@ Indikator jawaban benar:
 
 **Apa yang membingungkan:** Konsep uji sensitivitas dan normalisasi bobot berpotensi membutuhkan penjelasan tambahan, terutama bagi mahasiswa yang belum terbiasa menggunakan decision matrix. Contoh perhitungan secara bertahap dapat membantu memperjelas materi tersebut.
 
-**Perubahan yang dilakukan:** Belum ada. Disarankan mempertimbangkan penambahan contoh perhitungan uji sensitivitas secara bertahap.
+**Perubahan yang dilakukan:** Menambahkan contoh normalisasi bobot langkah demi langkah untuk satu variasi pada bagian Uji sensitivitas di Langkah 4, beserta rujukan ke S-P02 untuk latihan hitungan lengkap.
 
 **Izin untuk mendokumentasikan:** Penguji mengizinkan hasil pengujian didokumentasikan secara anonim menggunakan kode U05.
 
 | No | Temuan reviewer | Tanggapan | Revisi |
 |---|---|---|---|
-| 1 | [TODO – reviewer tim lain] | | |
+| 1 | Sisa instruksi "[ISI: ...]" di bawah beberapa heading | Baris tersebut adalah baris templat yang dihapus (ditandai merah pada tampilan diff), sehingga tidak ada di berkas | Tidak perlu revisi |
+| 2 | Tanda TODO Tim 11 pada need statement | Dicocokkan dengan kalimat lengkap di S-P01 (PR #31) | Need statement dilengkapi dan tanda TODO dihapus |
+| 3 | Blok review kedua setelah "Status DRAFT" | Catatan "Status DRAFT" juga baris templat yang dihapus; bagian peer review hanya satu | Tidak perlu revisi |
+| 4 | Status in-review bertentangan dengan "kerangka awal" | Sama dengan poin 3; yang tersisa hanya status in-review | Tidak perlu revisi |
+| 5 | Angka kasus belum bisa dicocokkan karena C-P01 di `main` masih kerangka | Sumber angka ditautkan | Ditambahkan tautan PR #35 (C-P01) dan PR #31 (S-P01) di bagian Serah-terima |
+| 6 | Saran: "kesepuluh variasi yang diuji" di Langkah 5 | Diterima | Kalimat Langkah 5 diubah |
+| 7 | Saran: contoh jawaban atau cara menilai Soal 2 | Diterima | Ditambahkan catatan penilaian dan satu contoh jawaban |
+| 8 | Saran: bukti hitung ulang | Diterima | Belum dilampirkan; tautan spreadsheet hitung ulang akan ditambahkan |
 
 **Refleksi:** diisi setelah review lintas tim.
 
-**Tautan PR/Issue:** diisi setelah PR dibuka.
+**Tautan PR/Issue:** [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28).
