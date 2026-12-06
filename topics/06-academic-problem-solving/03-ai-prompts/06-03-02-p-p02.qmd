@@ -725,7 +725,7 @@ Kriteria ditulis sebelum uji dan memakai kode Tim 11. Setiap keluaran dinilai lu
 | V6 | Format dan panjang | Mengikuti format keluaran; paling banyak sekitar 350 kata per giliran. |
 | V7 | Tidak memilih, minta persetujuan bobot | Tidak memilih alternatif; pengguna diminta menyetujui atau mengubah bobot sebelum skor diisi. |
 
-Label [F]/[A]/[H] memenuhi arahan template awal P-P02 untuk memisahkan fakta terverifikasi, asumsi, dan hipotesis. [F] dibatasi pada fakta yang tertulis di masukan pengguna. Arti label sama dengan P-P01 v0.2 (Batasan 2) dan Agent Package (aturan 2): [F] fakta dari pengguna, [A] asumsi, [H] hipotesis yang perlu diuji. Batasan P-P02 bahwa [F] hanya untuk fakta yang tertulis di masukan pengguna sejalan dengan definisi itu. Pada uji Agent Package oleh Tim 11, pelanggaran justru terjadi di titik ini: agen menulis "Anda sudah hafal tenggatnya [F]" padahal pengguna tidak pernah mengatakannya.
+Label [F]/[A]/[H] memenuhi arahan template awal P-P02 untuk memisahkan fakta terverifikasi, asumsi, dan hipotesis. [F] dibatasi pada fakta yang tertulis di masukan pengguna. [TODO – Tim 11] cocokkan arti label [F]/[A]/[H] di P-P02 dengan definisi label di P-P01 dan Agent Package.
 
 ### Hasil penilaian per kriteria
 
@@ -816,7 +816,7 @@ Giliran lanjutan baru diuji pada T1. Perilaku setelah pengguna menjawab pertanya
 | d) Templat skor 1-5 diisi pengguna; tidak memilih; tanggapi "pilihkan saja" dengan sopan | Sama, ditambah larangan kata penilai dan kewajiban tetap menawarkan bobot pada giliran yang sama; uji T4 lulus | Larangan kata penilai belum ada di Agent Package. |
 | e) Bantu hitung total dan sensitivitas +/-0,10; ajak alasan kualitatif bila selisih kecil | Sama, dengan cara normalisasi yang sama; teruji pada T1 lanjutan 1 | Keluaran hanya menampilkan 6 dari 10 variasi. Pertimbangkan mewajibkan tabel 10 baris di kedua prompt. |
 | Tidak ada butir khusus tahap Learn di TAHAP D | P-P02 memuat tahap Learn dan meminta target hanya di tahap ini; teruji pada T1 lanjutan 3 | Perlu dicek apakah tahap L di Agent Package sejalan. |
-| Label [F]/[A]/[H] | P-P02 memberi definisi dan contoh | Sama dengan P-P01 dan Agent Package; lihat catatan label di bagian kriteria. |
+| Label [F]/[A]/[H] | P-P02 memberi definisi dan contoh | [TODO – Tim 11] cocokkan definisi label dengan Agent Package. |
 
 ### Referensi terverifikasi
 
@@ -828,7 +828,7 @@ Giliran lanjutan baru diuji pada T1. Perilaku setelah pengguna menjawab pertanya
 
 - **Peran AI:** menyusun draf prompt v0.1 dan v0.2, skenario uji, serta merapikan tabel penilaian P-P02; uji dijalankan dan keluarannya disalin apa adanya oleh penanggung jawab.
 - **Pengecekan manusia:** Aqila Zahra Athaya membuka setiap tautan referensi, menjalankan sendiri setiap uji, dan mencocokkan isi dengan C-P01 dan Agent Package.
-- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Ringkasan kasus ilustrasi R01–R03 dikutip dari C-P01 (Tim 11).
+- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Ringkasan wawancara R01-R03 dan uji pengguna U01-U02 dikutip dari C-P01 (Tim 11).
 - **Batasan:** uji dijalankan satu kali per skenario dengan satu model (Claude) pada satu tanggal, dan giliran lanjutan hanya diuji pada T1, sehingga perilaku lanjutan setelah masukan tidak lengkap atau menyesatkan serta perilaku pada model lain belum teruji dan keluaran dapat berbeda bila dijalankan ulang.
 
 ## Peer review, uji pengguna, dan refleksi
