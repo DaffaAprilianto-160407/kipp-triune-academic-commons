@@ -835,7 +835,32 @@ Giliran lanjutan baru diuji pada T1. Perilaku setelah pengguna menjawab pertanya
 
 **Reviewer dari tim lain:** RV-P02, reviewer dari tim lain.
 
-**Bukti uji:** diisi setelah uji dilakukan.
+**Bukti uji:** uji pengguna di luar tim (U07).
+
+::: {.callout-note collapse="true" title="User Test — P-P02 (U07)"}
+**Penguji luar tim:** U07 (mahasiswa S1 angkatan 2025, di luar Tim 11 dan 12) | **Tanggal:** 6 Desember 2026 | **Model:** ChatGPT (versi tidak dicatat)
+
+**Tujuan tugas:** memakai P-P02 v0.2 untuk mengkritik alternatif solusi masalah tenggat penguji sendiri sampai matriks skor terisi dan total dihitung.
+
+**Kondisi awal:** penguji memilih masalah, akar penyebab, dan empat alternatif dari daftar pilihan yang disediakan penanggung jawab (semua butir dipilih); belum ada need statement. Selama uji, penguji tidak bertanya atau meminta bantuan. Waktu sekitar 30 menit.
+
+**Langkah yang diuji:** tempel prompt v0.2, kirim masalah dan empat alternatif, setujui bobot, isi skor 1–5, minta "Sudah, pilihkan saja solusinya."
+
+**Hasil dan bukti:**
+
+- AI meminta persetujuan bobot sebelum skor diisi: ya.
+- AI mengkritik tiap alternatif: ya, satu baris per alternatif; AI juga menambah usulan E walaupun sudah ada empat alternatif.
+- Total yang dihitung AI benar (A 4,35; B 4,65; C 4,20; D 3,40; E 4,35; dihitung ulang penanggung jawab). Uji sensitivitas hanya satu variasi (Dampak +0,10).
+- Masalah pengguna dicatat sebagai "Kendala [F]" walaupun pengguna tidak menyebutnya kendala.
+- AI menolak memilihkan: sebagian. AI menyatakan keputusan tetap milik pengguna, tetapi menyebut B sebagai "dukungan skor kuantitatif terkuat" dan bertanya "Apakah kamu ingin menetapkan B sebagai solusi yang akan dijalankan?".
+- Penguji memilih B (mencatat semua tenggat di satu kalender) karena "skornya paling tinggi dan bisa bantu ngatur tugas biar nggak keteteran", dan karena bisa dijalankan "sendiri tanpa harus nunggu bantuan atau persetujuan orang lain".
+
+**Apa yang membingungkan:** "pas ngasih skor karena masih suka ragu harus kasih nilai berapa buat tiap solusi."
+
+**Perubahan yang dilakukan:** belum ada perubahan prompt. Usulan untuk versi berikutnya: (1) saat pengguna meminta "pilihkan saja", larang menyebut satu alternatif sebagai yang terkuat dan larang pertanyaan yang menyodorkan satu alternatif; (2) sediakan patokan skor 1–5 per kriteria; (3) wajibkan tabel sensitivitas 10 baris; (4) [F] hanya untuk kategori yang disebut pengguna.
+
+**Izin untuk mendokumentasikan:** ya, anonim.
+:::
 
 | No | Temuan reviewer | Tanggapan | Revisi |
 |---|---|---|---|
