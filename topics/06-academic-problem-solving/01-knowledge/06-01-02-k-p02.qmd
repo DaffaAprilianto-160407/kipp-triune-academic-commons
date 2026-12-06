@@ -322,7 +322,7 @@ Indikator jawaban benar:
 | 5 | Angka kasus belum bisa dicocokkan karena C-P01 di `main` masih kerangka | Sumber angka ditautkan | Ditambahkan tautan PR #35 (C-P01) dan PR #31 (S-P01) di bagian Serah-terima |
 | 6 | Saran: "kesepuluh variasi yang diuji" di Langkah 5 | Diterima | Kalimat Langkah 5 diubah |
 | 7 | Saran: contoh jawaban atau cara menilai Soal 2 | Diterima | Ditambahkan catatan penilaian dan satu contoh jawaban |
-| 8 | Saran: bukti hitung ulang | Diterima | Belum dilampirkan; tautan spreadsheet hitung ulang akan ditambahkan |
+| 8 | Saran: bukti hitung ulang | Diterima | Dilampirkan [spreadsheet hitung ulang](https://github.com/eckmeel/repo/blob/main/portfolio/UAS/bukti/hitung-ulang-k-p02.xlsx) berisi rumus `SUMPRODUCT` untuk total berbobot dan kesepuluh variasi uji sensitivitas, beserta kolom pencocokan dengan angka K-P02 |
 
 **Refleksi:** diisi setelah review lintas tim.
 
