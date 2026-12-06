@@ -267,7 +267,32 @@ Indikator jawaban benar:
 
 **Reviewer dari tim lain:** RV-K02, reviewer dari tim lain.
 
-**Bukti uji:** diisi setelah uji dilakukan.
+**Bukti uji:**
+
+**User Test — K-P02**
+
+**Penguji luar tim:** U05 (Tim 09)
+
+**Tanggal:** 6 Desember 2026
+
+**Tujuan tugas:** Mengerjakan soal latihan K-P02 setelah membaca dan memahami materi mengenai alternatif solusi, pengambilan keputusan, dan evaluasi nilai.
+
+**Kondisi awal:** Sudah memahami konsep dasar pengambilan keputusan, tetapi belum terlalu mendalami penggunaan decision matrix berbobot dan uji sensitivitas dalam menyelesaikan masalah akademik.
+
+**Langkah yang diuji:** Membaca materi K-P02, memahami contoh penerapan, kemudian menjawab tiga soal latihan.
+
+**Hasil dan bukti:**
+
+- Soal 1: Berhasil membedakan alternatif dan kriteria serta menjelaskan alasan penetapan bobot sebelum pemberian skor.
+- Soal 2: Berhasil menyusun tiga alternatif solusi untuk masalah tugas pemrograman, termasuk alternatif sederhana, serta mengidentifikasi akar penyebab dan risiko setiap alternatif.
+- Soal 3: Berhasil menjelaskan pentingnya pertimbangan kualitatif, membedakan kualitas keputusan dengan hasil, serta memahami fungsi evaluasi nilai pada tahap Learn.
+- Jawaban tertulis U05 dirapikan formatnya menjadi PDF oleh penanggung jawab K-P02 tanpa mengubah isi jawaban.
+
+**Apa yang membingungkan:** Konsep uji sensitivitas dan normalisasi bobot berpotensi membutuhkan penjelasan tambahan, terutama bagi mahasiswa yang belum terbiasa menggunakan decision matrix. Contoh perhitungan secara bertahap dapat membantu memperjelas materi tersebut.
+
+**Perubahan yang dilakukan:** Belum ada. Disarankan mempertimbangkan penambahan contoh perhitungan uji sensitivitas secara bertahap.
+
+**Izin untuk mendokumentasikan:** Penguji mengizinkan hasil pengujian didokumentasikan secara anonim menggunakan kode U05.
 
 | No | Temuan reviewer | Tanggapan | Revisi |
 |---|---|---|---|
