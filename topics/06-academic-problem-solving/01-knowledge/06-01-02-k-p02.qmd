@@ -277,7 +277,7 @@ Indikator jawaban benar:
 
 ## Catatan penggunaan AI dan etika
 
-- **Peran AI:** menyusun draf penjelasan konsep, tabel miskonsepsi, diagram peta konsep, dan soal latihan K-P02.
+- **Peran AI:** Claude dipakai untuk menyusun draf penjelasan konsep, tabel miskonsepsi, diagram peta konsep, dan soal latihan K-P02, serta draf revisi tanggapan review Tim 01 (contoh normalisasi bobot dan contoh jawaban Soal 2) dan spreadsheet hitung ulang.
 - **Pengecekan manusia:** Akmal Nararya Hasan membuka setiap tautan referensi, menghitung ulang setiap angka, dan mencocokkannya dengan C-P01.
 - **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Kasus ilustrasi R01-R03 dikutip dari C-P01 (Tim 11), dan penguji luar tim ditulis dengan kode anonim U05.
 - **Batasan:** R01-R03, skor 1-5, dan hasil per putaran pada contoh adalah kasus ilustrasi dari C-P01, bukan data lapangan, sehingga angka-angkanya menunjukkan cara kerja tahap Decide dan tidak dapat dibaca sebagai bukti efektivitas alternatif A atau B. Uji pengguna luar tim baru dilakukan pada satu penguji (U05).
