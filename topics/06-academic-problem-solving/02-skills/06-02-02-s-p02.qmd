@@ -54,7 +54,7 @@ Serah-terima dari tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd) / [
 | 3 | Tidak ada tenggat internal dalam tugas kelompok | 7 dari 40 catatan kendala |
 
 - Kendala: tanggal tenggat dari pengampu.
-- Pareto: tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 13, R02 15, R03 12).
+- Pareto: tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 14, R02 13, R03 13).
 - Need statement (S-P01): "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok, agar pekerjaan tersebar ke beberapa minggu".
 
 Ringkasan pengguna dari C-P01 (kode anonim):
