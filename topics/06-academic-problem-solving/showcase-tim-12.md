@@ -198,3 +198,18 @@ Panduan Learn: ulang U bila catatan dan cek format sudah dilakukan tetapi hambat
 - P-P02 ([03-ai-prompts/06-03-02-p-p02.qmd](../03-ai-prompts/06-03-02-p-p02.qmd)) menguji kepatuhan agen pada butir a-e TAHAP D. Uji penerapan pada serah-terima kasus C-P01 menunjukkan agen menawarkan bobot dan tidak memilih, tetapi penyebab nomor 3 hilang dari ringkasan dan kritik B tidak mengaitkannya dengan penyebab itu. Usulan revisi P-P02: wajib menyalin ketiga akar penyebab apa adanya dan memetakan tiap alternatif ke nomor penyebabnya.
 - Dua uji pengguna menunjukkan pola yang sama di tahap Decide: alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Usulan untuk Agent Package: minta definisi dan risiko singkat sebelum alternatif masuk matriks.
 - Di tahap Learn, kedua pengguna menerima panduan tahap mana yang diulang (P, U, D, atau A) beserta alasannya, sejalan dengan siklus PUDAL di C-P01. Hasil putaran nyata kedua pengguna belum ada. [TODO – Tim 11] tentukan apakah data lanjutan uji pengguna dimasukkan ke tabel hasil per putaran C-P01.
+
+
+## Wawancara kebutuhan pengguna (W01–W03)
+
+Wawancara awal Tim 12 sesuai pedoman 1.4 dilakukan pada 6 Desember 2026 kepada tiga mahasiswa S1 angkatan 2025 di luar Tim 11 dan 12. Pewawancara: Aqila (W01, langsung), Owen (W02, chat), dan Davin (W03, chat). Semua responden memberi izin untuk dicatat secara anonim. Catatan lengkap disimpan di dokumen internal tim dan tidak dipublikasikan.
+
+Pertanyaan yang diajukan: (1) pekerjaan akademik yang paling sulit belakangan ini, (2) langkah yang sudah dicoba, (3) kesalahan yang paling sering terjadi, (4) bantuan yang dibutuhkan.
+
+| Kode | Fakta yang diceritakan | Pendapat responden | Dugaan Tim 12 |
+|---|---|---|---|
+| W01 | Mengerjakan beberapa tugas besar dengan tenggat berdekatan; memperkirakan tugas selesai 1–2 jam padahal lebih lama; menunda karena merasa tenggat masih lama; sudah mencoba daftar tugas dan jadwal | Butuh bantuan menentukan prioritas dan memecah tugas besar | Perkiraan waktu yang terlalu optimis dan tidak adanya cara memilih prioritas ikut menyebabkan penumpukan |
+| W02 | Sulit menerapkan teori ke kasus; membaca banyak sumber sampai bingung; pernah menyimpulkan dari satu sumber | Butuh penjelasan sederhana dan cara memilih informasi penting | Masalahnya lebih dekat ke pemahaman materi daripada pemilihan solusi; di luar cakupan paket Decide |
+| W03 | Tugas kelompok: pekerjaan dobel, bagian tertunda, hasil tidak nyambung saat digabung; sudah mencoba diskusi awal dan grup chat | Butuh pembagian tugas yang mudah dipantau | Tidak adanya tenggat internal dan pembagian tertulis membuat kelompok menunggu anggota |
+
+**Keterkaitan dengan artefak:** temuan W01 dan W03 sejalan dengan konteks K-P02 dan S-P02 (perkiraan waktu yang optimis dan tenggat internal kelompok). W02 dicatat apa adanya sebagai kebutuhan di luar cakupan paket Decide. Kebutuhan W01 untuk memahami instruksi tugas dan memecah tugas besar belum ditangani paket ini dan dicatat sebagai usulan pengembangan.
